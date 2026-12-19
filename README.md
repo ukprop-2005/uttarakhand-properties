@@ -111,7 +111,7 @@ npm run seed
 ```
 This creates:
 - Your administrator account (from `ADMIN_EMAIL` / `ADMIN_PASSWORD`)
-- Default site settings (phones `9999709744` & `8278556212`, office location `Delhi, India`, editable business hours)
+- Default site settings (phones `9999709744` & `8178556212`, office location `Delhi, India`, editable business hours)
 - 13 clearly labelled **DEMO** properties across Delhi, Dehradun, and Gujarat (plus 1 sample owner submission & 1 sample enquiry for testing admin workflows)
 
 ### 4. Start Backend & Frontend

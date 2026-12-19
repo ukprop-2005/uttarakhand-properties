@@ -4,7 +4,7 @@ export const COMPANY = {
   established: 2005,
   office: 'Delhi, India',
   tagline: 'Your Trusted Real Estate Partner Since 2005',
-  phones: ['9999709744', '8278556212'],
+  phones: ['9999709744', '8178556212'],
   areasServed: ['Delhi', 'Dehradun', 'Gujarat'],
 };
 

@@ -22,7 +22,7 @@ const siteSettingsSchema = new mongoose.Schema(
     tagline: { type: String, default: 'Your Trusted Real Estate Partner Since 2005', trim: true },
     establishedYear: { type: Number, default: 2005 },
     primaryPhone: { type: String, default: '9999709744', trim: true },
-    secondaryPhone: { type: String, default: '8278556212', trim: true },
+    secondaryPhone: { type: String, default: '8178556212', trim: true },
     email: { type: String, default: '', trim: true, lowercase: true },
     officeAddress: {
       type: String,

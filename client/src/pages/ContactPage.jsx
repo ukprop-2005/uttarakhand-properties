@@ -69,7 +69,7 @@ export const ContactPage = () => {
     <>
       <SEO
         title="Contact Us — Delhi Office"
-        description="Contact Uttarakhand Properties (Owner: Pushkar Singh Karasi) in Delhi. Call or WhatsApp 9999709744 / 8278556212 for properties in Delhi, Dehradun and Gujarat."
+        description="Contact Uttarakhand Properties (Owner: Pushkar Singh Karasi) in Delhi. Call or WhatsApp 9999709744 / 8178556212 for properties in Delhi, Dehradun and Gujarat."
       />
 
       <section className="bg-navy-950 pt-32 pb-14 text-white">
