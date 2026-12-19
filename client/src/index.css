@@ -1,0 +1,103 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    color: #0b192c;
+    background-color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: 'Playfair Display', Georgia, serif;
+  }
+
+  /* Custom subtle scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #f1f4f8;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #c1cad6;
+    border-radius: 999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #0b192c;
+  }
+}
+
+@layer components {
+  .container-lux {
+    @apply mx-auto w-full max-w-7xl px-4 sm:px-6 lg:px-8;
+  }
+
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-gold-500 px-6 py-3 text-sm font-semibold tracking-wide text-navy-950 transition-all duration-300 hover:bg-gold-400 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-navy {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm bg-navy-900 px-6 py-3 text-sm font-semibold tracking-wide text-white transition-all duration-300 hover:bg-navy-800 active:scale-[0.98] disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .btn-outline-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-gold-500 px-6 py-3 text-sm font-semibold tracking-wide text-gold-500 transition-all duration-300 hover:bg-gold-500 hover:text-navy-950 active:scale-[0.98];
+  }
+
+  .btn-outline-navy {
+    @apply inline-flex items-center justify-center gap-2 rounded-sm border border-navy-900/20 px-6 py-3 text-sm font-semibold tracking-wide text-navy-900 transition-all duration-300 hover:border-navy-900 hover:bg-navy-900 hover:text-white active:scale-[0.98];
+  }
+
+  .input-lux {
+    @apply w-full rounded-sm border border-slate-200 bg-white px-4 py-2.5 text-sm text-navy-900 placeholder:text-slate-400 transition-colors focus:border-gold-500 focus:outline-none focus:ring-2 focus:ring-gold-500/20;
+  }
+
+  .label-lux {
+    @apply mb-1.5 block text-xs font-semibold uppercase tracking-wider text-navy-800;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.22em] text-gold-600;
+  }
+
+  .eyebrow::before {
+    content: '';
+    @apply inline-block h-[1px] w-8 bg-gold-500;
+  }
+
+  .eyebrow-light {
+    @apply inline-flex items-center gap-3 text-xs font-semibold uppercase tracking-[0.22em] text-gold-300;
+  }
+
+  .eyebrow-light::before {
+    content: '';
+    @apply inline-block h-[1px] w-8 bg-gold-400;
+  }
+}
+
+/* Slow cinematic hero Ken Burns zoom */
+@keyframes heroZoom {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.09);
+  }
+}
+
+.animate-hero-zoom {
+  animation: heroZoom 20s ease-out infinite alternate;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-hero-zoom {
+    animation: none !important;
+  }
+}
