@@ -6,11 +6,11 @@
   "scripts": {
     "install:all": "npm --prefix server install && npm --prefix client install",
     "install:client": "npm --prefix client install --include=dev",
+    "postinstall": "npm run install:client",
     "dev:server": "npm --prefix server run dev",
     "dev:server:demo": "npm --prefix server run dev:demo",
     "dev:client": "npm --prefix client run dev",
-    "prebuild": "npm run install:client",
-    "build": "npm --prefix client run build",
+    "build": "npm run install:client && npm --prefix client run build",
     "seed": "npm --prefix server run seed",
     "start:server": "npm --prefix server start"
   }
