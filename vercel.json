@@ -1,0 +1,12 @@
+{
+  "framework": "vite",
+  "installCommand": "npm run install:client",
+  "buildCommand": "npm run build",
+  "outputDirectory": "client/dist",
+  "rewrites": [
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}

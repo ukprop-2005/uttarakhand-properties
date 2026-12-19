@@ -5,9 +5,11 @@
   "description": "UTTARAKHAND PROPERTIES — Full-stack real estate platform for Delhi, Dehradun, and Gujarat (Est. 2005)",
   "scripts": {
     "install:all": "npm --prefix server install && npm --prefix client install",
+    "install:client": "npm --prefix client install --include=dev",
     "dev:server": "npm --prefix server run dev",
     "dev:server:demo": "npm --prefix server run dev:demo",
     "dev:client": "npm --prefix client run dev",
+    "prebuild": "npm run install:client",
     "build": "npm --prefix client run build",
     "seed": "npm --prefix server run seed",
     "start:server": "npm --prefix server start"
